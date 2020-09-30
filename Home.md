@@ -5,14 +5,14 @@
 * EC2 - ec2-3-131-183-119.us-east-2.compute.amazonaws.com:8080/swagger-ui.html
 
 ## API
-* User
+* [User](https://github.com/MiribomPlatform/miribom-server/wiki/User-Resource)
     * create
     * get
     * update
     * delete
     * check    
-* Restaurant
-    * create
+* [Restaurant](https://github.com/MiribomPlatform/miribom-server/wiki/Restaurant-Resource)
+    * [create](https://github.com/MiribomPlatform/miribom-server/wiki/Restaurant-(create))
     * list
     * get
     * delete

@@ -31,7 +31,7 @@
 
 ### Methods
 
-#### [create]
+#### [create](https://github.com/MiribomPlatform/miribom-server/wiki/Restaurant-(create))
 레스토랑 생성
 #### [list]
 레스토랑 리스트 조회
