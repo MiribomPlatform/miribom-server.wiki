@@ -1,6 +1,3 @@
-# User
-사용자 Entity
-
 ### Resource Representation
 ```
 {
@@ -15,30 +12,31 @@
 }
 ```
 
-|이름|필수 여부|설명|
-|---|---------|---|
-|userNo| Y | 사용자 no |
-|userId| Y | 사용자 ID |
-|userName| Y | 사용자 이름 |
-|mobile| Y | 전화번호 |
-|avatar| N | 이미지 주소 (링크) 
-|regYmdt| Y | 등록 날짜 |
-|updateYmdt| Y | 수정 날짜 |
-|deleteReservedYmdt| Y | 삭제 예정 일시 |
+|Property|Type|Description|Note|
+|---|---------|---|---|
+|userNo| Integer | 사용자 no | |
+|userId| String | 사용자 ID | |
+|userName| String | 사용자 이름 | |
+|nickName| String | 사용자 닉네임 | writable |
+|mobile| String | 전화번호 | writable |
+|avatar| String | 이미지 | writable |
+|regYmdt| Datetime | 등록일시 | writable |
+|updateYmdt| Datetime | 수정일시 | writable |
+|deleteReservedYmdt| Datetime | 삭제 예정일시 | |
 
 ***
 
-### 관련 API
+### Methods
 
-* create
-  * 생성
-* list
-  * 리스트 조회
-* get
-  * 조회
-* delete
-  * 삭제
-* update
-  * 수정
-* check
-  * 권한 체크 (추후 수정)
+#### [create]
+사용자 생성
+#### [list]
+사용자 리스트 조회
+#### [get]
+사용자 정보 조회
+#### [delete]
+사용자 삭제
+#### [update]
+사용자 정보 수정
+#### [check]
+사용자 체크 (추후 수정)

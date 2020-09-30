@@ -1,6 +1,3 @@
-# Restaurant
-레스토랑 Entity
-
 ### Resource Representation
 ```
 {
@@ -17,32 +14,34 @@
 }
 ```
 
-|이름|필수 여부|설명|
-|---|---------|---|
-|restaurantNo| Y | 레스토랑 no |
-|restaurantName| Y | 레스토랑 이름 |
-|address| Y | 주소 |
-|mobile| Y | 전화번호 |
-|foodType| Y | 음식점 타입 <BR> 0: KOREAN <BR> 1: JAPANESE<BR> 2: CHINESE<BR> 3: WESTERN |
-|image| N | 이미지 주소 (링크) |
-|welcomeMessage| N | 레스토랑 안내 문구 |
-|regYmdt| Y | 등록 날짜 |
-|updateYmdt| Y | 수정 날짜 |
-|deleteReservedYmdt| Y | 삭제 예정 일시 |
+|Property|Type|Description|Note|
+|---|---------|---|---|
+|restaurantNo| Integer | 레스토랑 no | |
+|restaurantName| String | 레스토랑 이름 | writable |
+|address| String | 주소 | writable |
+|mobile| String | 전화번호 | writable |
+|foodType| Integer | 음식점 타입 | writable |
+|image| String | 이미지 주소 | writable |
+|welcomeMessage| String | 레스토랑 인사말 | writable |
+|regYmdt| Datetime | 등록일시 | |
+|updateYmdt| Datetime | 수정일시 | |
+|deleteReservedYmdt| Datetime | 삭제 예정일시 | |
 
 ***
 
-### 관련 API
+### Methods
 
-* create
-  * 생성
-* list
-  * 리스트 조회
-* get
-  * 조회
-* delete
-  * 삭제
-* update
-  * 수정
-* check
-  * 권한 체크 (추후 수정)
+#### [create]
+레스토랑 생성
+#### [list]
+레스토랑 리스트 조회
+#### [get]
+레스토랑 조회
+#### [delete]
+레스토랑 삭제
+#### [update]
+레스토랑 수정
+#### [check]
+레스토랑 접근 권한 체크 (추후 수정)
+#### [check-list]
+레스토랑 접근 권한 체크 (추후 수정)
