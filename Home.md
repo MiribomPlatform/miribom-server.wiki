@@ -1,10 +1,9 @@
-# Miribom server ver.0
-
-## Swagger
-* 로컬 - localhost:8080/swagger-ui.html
+# [API GUIDE](https://github.com/MiribomPlatform/miribom-server/wiki/API-Guide)
+# API Swagger
+* local - localhost:8080/swagger-ui.html
 * EC2 - ec2-3-131-183-119.us-east-2.compute.amazonaws.com:8080/swagger-ui.html
 
-## API
+# API 리스트
 * [User](https://github.com/MiribomPlatform/miribom-server/wiki/User-Resource)
     * create
     * get
