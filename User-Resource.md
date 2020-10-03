@@ -2,7 +2,7 @@
 ```
 {
   "userNo": Integer,
-  "userId": Integer,
+  "userId": String,
   "userName": String,
   "mobile": String,
   "avatar": String,
