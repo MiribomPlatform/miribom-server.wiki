@@ -4,7 +4,7 @@
 ## Request
 #### Request URL
 ```
-POST http://[host]:8080/restaurant/new
+POST http://[host]:8080/restaurants/new
 ```
 
 #### Query Parameters

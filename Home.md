@@ -5,11 +5,11 @@
 
 # API 리스트
 * [User](https://github.com/MiribomPlatform/miribom-server/wiki/User-Resource)
-    * create
+    * [create](https://github.com/MiribomPlatform/miribom-server/wiki/User-(create))
     * get
     * update
     * delete
-    * check    
+    * check
 * [Restaurant](https://github.com/MiribomPlatform/miribom-server/wiki/Restaurant-Resource)
     * [create](https://github.com/MiribomPlatform/miribom-server/wiki/Restaurant-(create))
     * list
