@@ -20,7 +20,6 @@ POST http://[host]:8080/users/new
 | userName | String | Y | 사용자 이름<br>- 최대: 50자 (한글 25자) |
 | mobile | String | Y | 전화번호<br>- 최대: 20자 |
 | email | String | Y | 이메일<br>- 최대: 100자 |
-| avatar | String | N | 이미지 주소 (링크)<BR>S3 스토리지 생성 이후 추가 |
 
 #### Request Example
 ##### 사용자 생성
@@ -29,8 +28,7 @@ POST http://[host]:8080/users/new
   "userId" : "ckddn9496",
   "userName" : "손창우",
   "mobile" : "01012345678",
-  "email" : "ckddn9496@github.com",
-  "avatar" : "https://...imageUrl...",
+  "email" : "ckddn9496@github.com"
 }
 ```
 
