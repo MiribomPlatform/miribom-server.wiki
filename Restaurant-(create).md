@@ -10,7 +10,7 @@ POST http://[host]:8080/restaurants/new
 #### Query Parameters
 | Name | Type | Mandatory | Description |
 | -------------- | ------- | -------- |------------------ |
-| userId | String | Y | 사용자ID |
+| userNo | Integer | Y | 사용자 NO |
 
 
 #### Request Body
