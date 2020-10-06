@@ -30,4 +30,5 @@ GET http://[host]:8080/users/[userNo]
 
 ### Error
 | HTTP Status | Code | Description |
+| -------------- | ----- | -------- |
 | 404 | NOT FOUND | 사용자 NO에 대한 정보가 존재하지 않을 때 |
