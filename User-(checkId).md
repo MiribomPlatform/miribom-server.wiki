@@ -1,4 +1,4 @@
-# User : get
+# User : checkId
 사용자 ID에 대하여 중복 여부를 체크한다.
 
 ## Request
