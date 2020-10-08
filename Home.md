@@ -13,7 +13,7 @@
 * [Restaurant](https://github.com/MiribomPlatform/miribom-server/wiki/Restaurant-Resource)
     * [create](https://github.com/MiribomPlatform/miribom-server/wiki/Restaurant-(create))
     * list
-        * by [userNo]
+        * by [userNo](https://github.com/MiribomPlatform/miribom-server/wiki/Restaurant-(List-by-userNo))
     * get
     * delete
     * update
