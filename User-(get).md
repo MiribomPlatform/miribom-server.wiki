@@ -4,24 +4,13 @@
 ## Request
 #### Request URL
 ```
-GET http://[host]:8080/users/[userNo]
+GET http://[host]:8080/users/{userNo}
 ```
 
 #### Path Parameters
 | Name | Type | Mandatory | Description |
 | -------------- | ------- | -------- |------------------ |
 | userNo | Integer | Y | 사용자 NO |
-
-
-#### Query Parameters
-| Name | Type | Mandatory | Description |
-| -------------- | ------- | -------- |------------------ |
-|  |  |  |  |
-
-#### Request Body
-| Name | Type | Mandatory | Description |
-| -------------- | ----- | -------- | -------------------------------- |
-|  |  |  |  |
 
 ## Response
 ### Success

@@ -7,11 +7,6 @@
 POST http://[host]:8080/users/new
 ```
 
-#### Query Parameters
-| Name | Type | Mandatory | Description |
-| -------------- | ------- | -------- |------------------ |
-|  |  |  |  |
-
 
 #### Request Body
 | Name | Type | Mandatory | Description |

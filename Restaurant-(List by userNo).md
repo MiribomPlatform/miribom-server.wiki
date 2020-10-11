@@ -12,11 +12,6 @@ GET http://[host]:8080/restaurants
 | ---- | ---- | --------- |------------ |
 | userNo | Integer | Y | 사용자 NO |
 
-
-#### Request Body
-| Name | Type | Mandatory | Description |
-| ---- | ---- | --------- | ----------- |
-
 ## Response
 ### Success
 ##### Status 200

@@ -13,11 +13,6 @@ GET http://[host]:8080/users/checkId
 | userId | String | Y | 사용자 ID |
 
 
-#### Request Body
-| Name | Type | Mandatory | Description |
-| -------------- | ----- | -------- | -------------------------------- |
-|  |  |  |  |
-
 ## Response
 ### Success
 ##### Status 200

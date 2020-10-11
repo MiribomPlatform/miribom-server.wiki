@@ -30,15 +30,15 @@
 
 ### Methods
 
-#### [create]
+#### [create](https://github.com/MiribomPlatform/miribom-server/wiki/User-(create))
 사용자 생성
 #### [list]
 사용자 리스트 조회
-#### [get]
+#### [get](https://github.com/MiribomPlatform/miribom-server/wiki/User-(get))
 사용자 정보 조회
-#### [delete]
+#### [delete](https://github.com/MiribomPlatform/miribom-server/wiki/User-(delete))
 사용자 삭제
-#### [update]
+#### [update](https://github.com/MiribomPlatform/miribom-server/wiki/User-(update))
 사용자 정보 수정
-#### [check]
-사용자 체크 (추후 수정)
+#### [checkId](https://github.com/MiribomPlatform/miribom-server/wiki/User-(checkId))
+사용자 ID 중복 체크 (추후 수정)

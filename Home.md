@@ -7,8 +7,8 @@
 * [User](https://github.com/MiribomPlatform/miribom-server/wiki/User-Resource)
     * [create](https://github.com/MiribomPlatform/miribom-server/wiki/User-(create))
     * [get](https://github.com/MiribomPlatform/miribom-server/wiki/User-(get))
-    * update
-    * delete
+    * [update](https://github.com/MiribomPlatform/miribom-server/wiki/User-(update))
+    * [delete](https://github.com/MiribomPlatform/miribom-server/wiki/User-(delete))
     * [checkId](https://github.com/MiribomPlatform/miribom-server/wiki/User-(checkId))
 * [Restaurant](https://github.com/MiribomPlatform/miribom-server/wiki/Restaurant-Resource)
     * [create](https://github.com/MiribomPlatform/miribom-server/wiki/Restaurant-(create))
